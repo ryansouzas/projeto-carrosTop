@@ -1,6 +1,7 @@
 import './styles.css';
 import Header from "../../components/Header";
 import SearchBar from '../../components/SearchBar';
+import Card from '../../components/Card';
 
 
 export default function Catalog() {
@@ -14,7 +15,16 @@ export default function Catalog() {
                     </div>
 
                     <div className='ct-catalog-cards-container'>
-                        <div>test</div>
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
+                        <Card />
                     </div>
                 </section>
             </main>
